@@ -1,9 +1,5 @@
-Introduction
--------------
-HP System Health Application and Command Line Utilities
 
-Usage Samples
-=============
+HP System Health Application and Command Line Utilities
 
 Capture complete Management configuration
 -----------------------------------------
