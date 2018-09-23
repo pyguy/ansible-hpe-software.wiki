@@ -17,4 +17,4 @@ These are the packages:
 | [[ssacli]]	| HPE Command Line Smart Storage Administration Utility |
 | [[ssaducli	]] | HPE Command Line Smart Storage Administration Diagnostics |
 | [[ssa]]	| HPE Array Smart Storage Administration Service |
-| [[lldpd]] | Link-Layer Discovery Protocol (LLDP and CDP) |
+| [lldpd](LLDP) | Link-Layer Discovery Protocol (LLDP and CDP) |
