@@ -1,1 +1,1 @@
-hi
+let's get to the [[HP commands]] section after package installation 
