@@ -18,3 +18,5 @@ These are the packages:
 | ssaducli	| HPE Command Line Smart Storage Administration Diagnostics |
 | ssa	| HPE Array Smart Storage Administration Service |
 | lldpd | Link-Layer Discovery Protocol (LLDP and CDP) |
+
+let's get to the [[HP commands]] section after package installation 
