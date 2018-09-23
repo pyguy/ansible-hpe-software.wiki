@@ -3,7 +3,7 @@ Welcome to the ansible-hpe-software wiki!
 This ansible role installs the software needed for hypervisors and hosts running on HPE baremetals.
 
 
-These are the tools
+These are the packages:
 
 | package  | description |
 |:---------------|-------------------------------------------------------------------------------------------------------------------------------------|
