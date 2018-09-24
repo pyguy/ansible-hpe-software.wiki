@@ -3,8 +3,8 @@ Usage
 -----
 help command
 
-```sh
-ssacli help
+```
+# ssacli help
 
 CLI Syntax
    A typical SSACLI command line consists of three parts: a target device,
@@ -89,7 +89,7 @@ additional keywords will further filter the help output. Examples:
 ```
 show command
 
-```sh
+```
 # ssacli ctrl all show
 
 Smart Array P440ar in Slot 0 (Embedded)   (sn: PDNLH0BRH43BCT)
