@@ -59,7 +59,7 @@ ID     TYPE        LOCATION      STATUS  REDUNDANT
 ```
 hplog -v
 --------
-Call to view the entire log (IMIL Log)
+Call to view the entire log (IML Log)
 ```
 # hplog -v
 
