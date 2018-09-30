@@ -26,5 +26,5 @@ copy the following text into the `/tmp/reset_ilo_pass.xml` file:
 change the password in the specified field and run the command below:
 
 ```sh
-hponcfg -w -f /tmp/reset_ilo_pass.xml
+hponcfg -f /tmp/reset_ilo_pass.xml
 ```
