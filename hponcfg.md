@@ -31,7 +31,7 @@ hponcfg -f /tmp/reset_ilo_pass.xml
 
 Some HPE iLO XML Scripts
 -------------------
-Add user account to iLO
+**Add user account to iLO**
 
 ```xml
 <RIBCL VERSION="2.0">
@@ -51,7 +51,7 @@ Add user account to iLO
  </LOGIN>
 </RIBCL>
 ```
-Change iLO network configuration
+**Change iLO network configuration**
 ```xml
 <RIB_INFO mode="write"><MOD_NETWORK_SETTINGS>
     <ENABLE_NIC VALUE="Y"/>
@@ -86,7 +86,7 @@ Change iLO network configuration
     <STATIC_ROUTE_3 DEST="0.0.0.0" GATEWAY="0.0.0.0"/>
 </MOD_NETWORK_SETTINGS></RIB_INFO>
 ```
-Clear iLO and Integrated Management Log
+**Clear iLO and Integrated Management Log**
 
 ```xml
 <RIBCL VERSION="2.0">
@@ -100,7 +100,7 @@ Clear iLO and Integrated Management Log
 </LOGIN>
 </RIBCL>
 ```
-Disable blade auto power on after population
+**Disable blade auto power on after population**
 
 ```xml
 <RIBCL VERSION="2.0">
@@ -113,7 +113,7 @@ Disable blade auto power on after population
 </RIBCL>
 ```
 
-Mount Virtual CD
+**Mount Virtual CD**
 
 ```xml
 <RIBCL VERSION="2.0">
@@ -124,7 +124,8 @@ Mount Virtual CD
  </LOGIN>
 </RIBCL>
 ```
- Update iLO Lic
+
+**Update iLO Lic**
 
 ```xml
 <RIBCL VERSION="2.0">

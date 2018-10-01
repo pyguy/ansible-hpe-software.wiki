@@ -15,6 +15,6 @@ These are the packages:
 | hpsmh	| HPE System Management Homepage (Gen9 and earlier) |
 | hp-smh-templates | HPE System Management Homepage Templates (Gen9 and earlier) |
 | [[ssacli]]	| HPE Command Line Smart Storage Administration Utility |
-| ssaducli | HPE Command Line Smart Storage Administration Diagnostics |
+| [[ssaducli]] | HPE Command Line Smart Storage Administration Diagnostics |
 | ssa	| HPE Array Smart Storage Administration Service |
 | [lldpd](LLDP) | Link-Layer Discovery Protocol (LLDP and CDP) |

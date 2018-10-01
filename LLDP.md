@@ -1,7 +1,7 @@
 Introduction
 ------------------
 
-LLDP or Link-Layer Discovery Protocol is an industry standard protocol designed to supplant proprietary Link-Layer protocols such as EDP or CDP. The goal of LLDP is to provide an inter-vendor compatible mechanism to deliver Link-Layer notifications to adjacent network devices.
+LLDP or **Link-Layer Discovery Protocol** is an industry standard protocol designed to supplant proprietary Link-Layer protocols such as EDP or CDP. The goal of LLDP is to provide an inter-vendor compatible mechanism to deliver Link-Layer notifications to adjacent network devices.
 
 help
 ----
@@ -21,16 +21,16 @@ unconfigure  Unconfigure system settings
 ```
 
 Usage
----------
+-----
 
-At first ensure that the `lldpd` service is not running, then force it to run in cisco compatible mode, CDP or Cisco Discovery Protocol:
+At first ensure that the `lldpd` service is not running, then force it to run in cisco compatible mode, **CDP** or Cisco Discovery Protocol:
 
 ```
 # systemctl stop lldpd
 
 # lldpd -c
 ```
-then detect the neghbor switch information connected to your network card:
+then detect the neighbor switch port information connected to your network card:
 
 ```
 # lldpcli update
