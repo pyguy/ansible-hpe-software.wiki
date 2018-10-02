@@ -101,3 +101,83 @@ Smart Array P440ar in Slot 0 (Embedded)
    Cache Status: OK
    Battery/Capacitor Status: OK
 ```
+View Physical Drive Status
+```
+# ssacli ctrl slot=0 pd all show status
+
+   physicaldrive 1I:1:1 (port 1I:box 1:bay 1, 146 GB): OK
+   physicaldrive 1I:1:2 (port 1I:box 1:bay 2, 146 GB): OK
+   physicaldrive 1I:1:3 (port 1I:box 1:bay 3, 300 GB): OK
+   physicaldrive 1I:1:4 (port 1I:box 1:bay 4, 300 GB): OK
+   physicaldrive 2I:1:6 (port 2I:box 1:bay 6, 300 GB): OK
+   physicaldrive 2I:1:7 (port 2I:box 1:bay 7, 300 GB): OK
+   physicaldrive 2I:1:8 (port 2I:box 1:bay 8, 300 GB): OK
+```
+View Individual Physical Drive Status
+```
+# ssacli ctrl slot=0 pd 2I:1:6 show detail
+
+Smart Array P410i in Slot 0 (Embedded)
+
+   unassigned
+
+      physicaldrive 2I:1:6
+         Port: 2I
+         Box: 1
+         Bay: 6
+         Status: OK
+         Drive Type: Unassigned Drive
+         Interface Type: SAS
+         Size: 300 GB
+         Rotational Speed: 10000
+         Firmware Revision: HPD4
+         Serial Number: EB01PC416C4C1214
+         Model: HP      EG0300FBDSP
+         Current Temperature (C): 38
+         Maximum Temperature (C): 56
+         PHY Count: 2
+         PHY Transfer Rate: 6.0Gbps, Unknown
+```
+View All Logical Drives
+```
+# ssacli ctrl slot=0 ld all show
+
+Smart Array P410i in Slot 0 (Embedded)
+
+   array A
+
+      logicaldrive 1 (136.7 GB, RAID 1, OK)
+```
+View Detailed Logical Drive Status
+```
+# ssacli ctrl slot=0 ld 2 show
+
+Smart Array P410i in Slot 0 (Embedded)
+
+   array B
+
+      Logical Drive: 2
+         Size: 1.1 TB
+         Fault Tolerance: RAID 5
+         Heads: 255
+         Sectors Per Track: 32
+         Cylinders: 65535
+         Strip Size: 256 KB
+         Full Stripe Size: 1024 KB
+         Status: OK
+         Caching:  Enabled
+         Parity Initialization Status: In Progress
+         Unique Identifier: 600508B1001031303144363143301000
+         Disk Name: /dev/cciss/c0d1
+         Mount Points: None
+         Logical Drive Label: A4967E2950014380101D61C008BE
+         Drive Type: Data
+```
+Create New RAID 5 Logical Drive
+```
+# ssacli ctrl slot=0 create type=ld drives=1I:1:3,1I:1:4,2I:1:6,2I:1:7,2I:1:8 raid=5
+```
+Rescan for New Devices
+```
+# ssacli rescan
+```
