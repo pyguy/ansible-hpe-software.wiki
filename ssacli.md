@@ -87,19 +87,41 @@ additional keywords will further filter the help output. Examples:
    help extend
    help <keyword> <keyword> ... <keyword>
 ```
-show command
+View Controller Status
+```
+# ssacli ctrl all show status
+
+Smart Array P410i in Slot 0 (Embedded)
+   Controller Status: OK
+   Cache Status: OK
+```
+Display Controller and Disk Status
 
 ```
 # ssacli ctrl all show
 
 Smart Array P440ar in Slot 0 (Embedded)   (sn: PDNLH0BRH43BCT)
 
-# ssacli ctrl all show status
+# ssacli ctrl all show config
 
-Smart Array P440ar in Slot 0 (Embedded)
-   Controller Status: OK
-   Cache Status: OK
-   Battery/Capacitor Status: OK
+Smart Array P410i in Slot 0 (Embedded)    (sn: 50014380101D61C0)
+
+   array A (SAS, Unused Space: 0  MB)
+
+      logicaldrive 1 (136.7 GB, RAID 1, OK)
+
+      physicaldrive 1I:1:1 (port 1I:box 1:bay 1, SAS, 146 GB, OK)
+      physicaldrive 1I:1:2 (port 1I:box 1:bay 2, SAS, 146 GB, OK)
+
+   unassigned
+
+      physicaldrive 1I:1:3 (port 1I:box 1:bay 3, SAS, 300 GB, OK)
+      physicaldrive 1I:1:4 (port 1I:box 1:bay 4, SAS, 300 GB, OK)
+      physicaldrive 2I:1:6 (port 2I:box 1:bay 6, SAS, 300 GB, OK)
+      physicaldrive 2I:1:7 (port 2I:box 1:bay 7, SAS, 300 GB, OK)
+      physicaldrive 2I:1:8 (port 2I:box 1:bay 8, SAS, 300 GB, OK)
+
+   SEP (Vendor ID PMCSIERA, Model  SRC 8x6G) 250 (WWID: 50014380101D61CF)
 ```
 View Physical Drive Status
 ```
